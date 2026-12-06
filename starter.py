@@ -46,7 +46,7 @@ def play_room():
 
         else:
             print()
-            print("Game over!")
+            print("You chose the wrong answer too many times, you lost. Game over!")
             return
 
 
