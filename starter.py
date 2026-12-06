@@ -25,7 +25,8 @@ def play_room():
                 print()
                 print("You use the key.")
                 print("The door opens!")
-                print("You escaped the room! You WIN!")
+                print("Congratulations! You escaped the room! You WIN!")
+
                 return
             else:
                 print()
