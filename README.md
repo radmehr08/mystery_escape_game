@@ -50,9 +50,9 @@ python starter.py
 
 ## Contributors
 
-- **Genius-Progarmmer** — Project Creator & Developer
+- **radmehr08** — Project Creator & Developer
 
-GitHub: [@Genius-Progarmmer](https://github.com/Genius-Progarmmer)
+GitHub: [@radmehr08](https://github.com/radmehr08)
 
 ---
 
