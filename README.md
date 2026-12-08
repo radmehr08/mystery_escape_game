@@ -1,32 +1,59 @@
 # Mystery Escape Game
 
-## Project Name
-**Mystery Escape Game**
+A text-based adventure game where the player wakes up inside a locked room and must find a hidden key to escape. Explore the room, interact with different objects, and make the right decisions to find a way out.
 
-## About The Game
-Mystery Escape Game is a simple text-based adventure game written in Python. The player wakes up in a locked room and must find a hidden key to unlock the door and escape.
+## Features
 
-Players can explore different objects in the room, search for clues, and make choices to complete the game.
+- **Interactive Gameplay:** Make choices to explore the room.
+- **Key System:** Find a hidden key to unlock the door.
+- **Multiple Interactions:** Check the door, look under the table, and examine the window.
+- **Win Condition:** Find the key and successfully escape the room.
+- **Game Over System:** Incorrect choices can end the game.
+- **Simple Controls:** Play using numbered options in the terminal.
+- **Python-Based:** Developed using Python without external libraries.
 
-## How to Run the Project
+## How to Run
 
-### 1. Install Python
-Make sure Python is installed on your computer.
+### Requirements
 
-### 2. Download the Project
+- Python 3 installed on your computer.
+
+### Steps
+
+1. Clone the repository:
+
 ```bash
-git clone https://github.com/radmehr08/mystery_escape_game
+git clone https://github.com/Genius-Progarmmer/mystery_escape_game.git
 ```
 
-### 3. Open the Project Folder
+2. Open the project folder:
+
 ```bash
 cd mystery_escape_game
 ```
 
-### 4. Run the Game
+3. Run the game:
+
 ```bash
 python starter.py
 ```
 
-### 5. Start Playing!
-Follow the instructions displayed in the terminal, choose your actions, find the key, and escape the room.
+4. Follow the instructions displayed in the terminal and find the key to escape.
+
+## Screenshots
+
+### Win
+![win](images/win.jpeg)
+
+### Loose
+![loose](images/lose.jpeg)
+
+## Contributors
+
+- **Genius-Progarmmer** — Project Creator & Developer
+
+GitHub: [@Genius-Progarmmer](https://github.com/Genius-Progarmmer)
+
+---
+
+**Enjoy playing Mystery Escape Game!**
