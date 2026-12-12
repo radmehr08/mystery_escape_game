@@ -1,6 +1,6 @@
 # Mystery Escape Game
 
-A text-based adventure game where the player wakes up inside a locked room and must find a hidden key to escape. Explore the room, interact with different objects, and make the right decisions to find a way out.
+An immersive, text-based escape adventure where every decision matters. Trapped inside a mysterious locked room, you must investigate your surroundings, uncover hidden clues, and solve the mystery to find your way out. Explore carefully, make strategic choices, and see if you have what it takes to escape.
 
 ## Features
 
