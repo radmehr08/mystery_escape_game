@@ -11,6 +11,7 @@ A text-based adventure game where the player wakes up inside a locked room and m
 - **Game Over System:** Incorrect choices can end the game.
 - **Simple Controls:** Play using numbered options in the terminal.
 - **Python-Based:** Developed using Python without external libraries.
+- **Second Room:** A second room shows up after you escape the first one
 
 ## How to Run
 
