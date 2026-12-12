@@ -24,7 +24,7 @@ A text-based adventure game where the player wakes up inside a locked room and m
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Genius-Progarmmer/mystery_escape_game.git
+git clone https://github.com/radmehr08/mystery_escape_game.git
 ```
 
 2. Open the project folder:
